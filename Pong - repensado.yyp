@@ -31,6 +31,7 @@
     {"id":{"name":"obj_botao_modo_de_jogo","path":"objects/obj_botao_modo_de_jogo/obj_botao_modo_de_jogo.yy",},},
     {"id":{"name":"obj_botao_sair","path":"objects/obj_botao_sair/obj_botao_sair.yy",},},
     {"id":{"name":"obj_colisor","path":"objects/obj_colisor/obj_colisor.yy",},},
+    {"id":{"name":"obj_match_point","path":"objects/obj_match_point/obj_match_point.yy",},},
     {"id":{"name":"obj_placar","path":"objects/obj_placar/obj_placar.yy",},},
     {"id":{"name":"obj_raquete1","path":"objects/obj_raquete1/obj_raquete1.yy",},},
     {"id":{"name":"obj_raquete2","path":"objects/obj_raquete2/obj_raquete2.yy",},},

@@ -22,7 +22,7 @@ if(x > 640 or x < 0)
 	
 	speed = 0;
 
-	if(global.gols_fora >= global.gols_max or global.gols_casa >= global.gols_max)
+	if(global.gols_fora >= global.gols_max) or (global.gols_casa >= global.gols_max)
 	{
 		speed = 0;
 	}
